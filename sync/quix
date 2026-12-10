@@ -1,5 +1,5 @@
 #!/bin/bash
-# Synchronisation vers NoDC avec quix (https://forgejo.treto.dev/nodc/quix)
+# Synchronisation vers Quixot avec quix (https://forgejo.treto.dev/nodc/quix)
 # Le quix.toml du dépôt (redirections, en-têtes) est lu s'il existe.
 # Exécuté dans le sandbox (sandbox/sync), avec les outils de mise dans le PATH.
 #
